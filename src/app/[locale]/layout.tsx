@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import { Geist } from "next/font/google";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { setRequestLocale } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
+import { cn } from "@/lib/utils";
+import "@/app/globals.css";
+
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+
+export const metadata: Metadata = {
+  title: {
+    default: "Terry Lee — 풀스택 개발 파트너",
+    template: "%s | Terry Lee",
+  },
+  description:
+    "기획부터 운영까지, 빠진 곳 없이. 레거시 리뉴얼·신규 개발·유지보수를 책임지는 풀스택 파트너.",
+};
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: Readonly<{
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}>) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+  setRequestLocale(locale);
+
+  return (
+    <html lang={locale} className={cn("font-sans", geist.variable)}>
+      <body className="antialiased">
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

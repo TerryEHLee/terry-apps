@@ -1,0 +1,15 @@
+{
+  "Nav": {
+    "work": "Work",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "headline": "From planning to operations — nothing left out.",
+    "subheadline": "A full-stack partner who modernizes legacy stacks, catches what non-technical clients miss, and stays accountable long after deployment.",
+    "ctaPrimary": "Request a free consultation",
+    "ctaSecondary": "See case studies",
+    "responseSla": "Reply within 24 hours · First meeting free"
+  }
+}
