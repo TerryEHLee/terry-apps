@@ -5,11 +5,115 @@
     "about": "소개",
     "contact": "문의"
   },
+  "LanguageSwitcher": {
+    "ariaLabel": "언어 변경",
+    "ko": "한국어",
+    "en": "English"
+  },
   "Hero": {
     "headline": "기획부터 운영까지, 빠진 곳 없이.",
     "subheadline": "레거시를 모던 스택으로 옮기고, 비개발자가 놓치는 부분을 챙기며, 배포 이후에도 끝까지 책임지는 풀스택 파트너.",
     "ctaPrimary": "무료 상담 신청",
     "ctaSecondary": "작업 사례 보기",
     "responseSla": "평균 24시간 내 회신 · 첫 미팅 무료"
+  },
+  "Differentiator": {
+    "eyebrow": "왜 다른가",
+    "title": "외주 개발자가 아니라, 함께 만드는 파트너",
+    "card1": {
+      "title": "기획·디자인·개발 한 사람이",
+      "description": "여러 단계를 거치며 손실되는 의사결정 정보 없이, 클라이언트의 의도를 끝까지 일관되게 구현합니다."
+    },
+    "card2": {
+      "title": "빠진 것 챙기는 책임감",
+      "description": "비개발자가 놓치기 쉬운 흐름·예외 케이스·UX 디테일을 여러 프로젝트 경험으로 사전에 보완합니다."
+    },
+    "card3": {
+      "title": "배포 이후도 끝까지",
+      "description": "출시가 시작입니다. 모니터링·버그 수정·점진 개선을 운영 단계까지 함께 책임집니다."
+    }
+  },
+  "Services": {
+    "eyebrow": "서비스",
+    "title": "이런 일을 합니다",
+    "subtitle": "프로젝트 단위 견적 · 문의 시 24시간 내 회신",
+    "card1": {
+      "title": "신규 서비스 개발",
+      "description": "기획부터 배포까지 풀 사이클",
+      "recommended": "MVP·풀 프로덕트가 필요하신 분"
+    },
+    "card2": {
+      "title": "레거시 리뉴얼",
+      "description": "PHP·구버전 → Next.js·모던 스택",
+      "recommended": "기존 시스템이 한계에 도달한 분"
+    },
+    "card3": {
+      "title": "기능 추가 · 개선",
+      "description": "운영 중인 서비스에 점진적 확장",
+      "recommended": "출시된 서비스를 진화시키려는 분"
+    },
+    "card4": {
+      "title": "성능 최적화",
+      "description": "느린 페이지·쿼리 진단 + 해결",
+      "recommended": "트래픽이 늘어나며 한계가 보이는 분"
+    },
+    "card5": {
+      "title": "운영 · 유지보수",
+      "description": "배포·모니터링·장애 대응 (월 단위)",
+      "recommended": "내부 개발자 없이 안정 운영이 필요한 분"
+    }
+  },
+  "Cases": {
+    "eyebrow": "작업 사례",
+    "title": "최근에 함께한 프로젝트",
+    "viewAll": "전체 작업 사례 보기",
+    "case1": {
+      "client": "Cafe24 기반 회원제 서비스",
+      "type": "레거시 리뉴얼",
+      "summary": "PHP 레거시 시스템을 Next.js 풀스택으로 무중단 점진 마이그레이션."
+    },
+    "case2": {
+      "client": "C-Mate · 크리스천 매칭 플랫폼",
+      "type": "신규 개발 + 운영",
+      "summary": "관리자/유저 두 트랙 풀스택 + 매칭 알고리즘 + Cafe24 외부 DB 연동."
+    },
+    "case3": {
+      "client": "사이드 프로젝트 4건",
+      "type": "신규 개발",
+      "summary": "퍼스널 도구·서비스 시제품 구축."
+    }
+  },
+  "FinalCta": {
+    "title": "프로젝트가 있으시면, 한 번 이야기해봐요.",
+    "subtitle": "첫 미팅은 무료입니다. 무엇부터 시작할지, 가능 여부, 예상 일정까지 솔직하게 알려드려요.",
+    "button": "무료 상담 신청"
+  },
+  "Footer": {
+    "tagline": "Terry Lee · 풀스택 개발 파트너",
+    "contactLabel": "문의",
+    "email": "terryehlee@gmail.com",
+    "kakao": "KakaoTalk @terryehlee",
+    "copyright": "© 2026 Terry Lee. All rights reserved."
+  },
+  "About": {
+    "title": "소개",
+    "intro": "안녕하세요, Terry Lee 입니다.",
+    "nameStoryTitle": "이름에 담긴 의미",
+    "nameStory": "한국 본명 이은한의 이니셜은 EHLee. EH가 한글 \"태\"의 발음과 비슷해서, 이를 본떠 영문명 Terry(테리)를 골랐습니다. 그래서 도메인은 terryehlee.com — 본명, 발음, 페르소나가 한 자리에 모입니다.",
+    "bodyTitle": "어떤 일을 해왔는가",
+    "body": "Cafe24 기반 PHP 레거시를 Next.js 풀스택으로 대규모 리뉴얼. C-Mate 매칭 플랫폼 풀 사이클 운영. SI 업체에서 다양한 규모의 프로젝트 경험. 1인 프리랜서로서 기획·디자인·개발·운영을 모두 책임지는 작업을 합니다."
+  },
+  "ServicesPage": {
+    "title": "서비스",
+    "subtitle": "한 사람이 처음부터 끝까지. 작업 형태와 규모에 따라 견적은 케이스별로 산정합니다."
+  },
+  "Contact": {
+    "title": "문의",
+    "subtitle": "프로젝트 의뢰 · 상담을 받습니다. 평균 24시간 내 회신.",
+    "formNote": "문의 폼은 곧 활성화됩니다. 우선 이메일이나 카톡으로 연락주세요."
+  },
+  "Work": {
+    "title": "작업 사례",
+    "subtitle": "더 자세한 케이스 스터디는 곧 추가됩니다."
   }
 }

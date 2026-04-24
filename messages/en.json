@@ -5,11 +5,115 @@
     "about": "About",
     "contact": "Contact"
   },
+  "LanguageSwitcher": {
+    "ariaLabel": "Change language",
+    "ko": "한국어",
+    "en": "English"
+  },
   "Hero": {
     "headline": "From planning to operations — nothing left out.",
     "subheadline": "A full-stack partner who modernizes legacy stacks, catches what non-technical clients miss, and stays accountable long after deployment.",
     "ctaPrimary": "Request a free consultation",
     "ctaSecondary": "See case studies",
     "responseSla": "Reply within 24 hours · First meeting free"
+  },
+  "Differentiator": {
+    "eyebrow": "Why different",
+    "title": "Not an outsourced developer — a partner who builds with you",
+    "card1": {
+      "title": "Planning, design, and development by one person",
+      "description": "No lost decisions across handoffs — your intent is implemented consistently from concept to ship."
+    },
+    "card2": {
+      "title": "Catching what gets missed",
+      "description": "Non-technical clients miss flows, edge cases, and UX details. Years of experience surface and address them upfront."
+    },
+    "card3": {
+      "title": "Accountability beyond launch",
+      "description": "Launch is the start. Monitoring, bug fixes, and incremental improvements continue into operations."
+    }
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "What I do",
+    "subtitle": "Per-project pricing · Reply within 24 hours",
+    "card1": {
+      "title": "New product development",
+      "description": "Full cycle from planning to deployment",
+      "recommended": "If you need an MVP or full product"
+    },
+    "card2": {
+      "title": "Legacy renewal",
+      "description": "PHP / older stacks → Next.js / modern stack",
+      "recommended": "If your existing system has hit limits"
+    },
+    "card3": {
+      "title": "Feature additions / improvements",
+      "description": "Incremental expansion of running services",
+      "recommended": "If you have a launched product to evolve"
+    },
+    "card4": {
+      "title": "Performance optimization",
+      "description": "Diagnose and resolve slow pages and queries",
+      "recommended": "If traffic growth is exposing limits"
+    },
+    "card5": {
+      "title": "Operations and maintenance",
+      "description": "Deployment, monitoring, incident response (monthly)",
+      "recommended": "If you need stable ops without an in-house dev"
+    }
+  },
+  "Cases": {
+    "eyebrow": "Selected work",
+    "title": "Recent projects",
+    "viewAll": "See all work",
+    "case1": {
+      "client": "Cafe24-based membership service",
+      "type": "Legacy renewal",
+      "summary": "Incremental zero-downtime migration of PHP legacy to a Next.js full-stack."
+    },
+    "case2": {
+      "client": "C-Mate · Christian matching platform",
+      "type": "New build + operations",
+      "summary": "Two-track full-stack admin/user + matching algorithm + Cafe24 external DB integration."
+    },
+    "case3": {
+      "client": "Four side projects",
+      "type": "New build",
+      "summary": "Personal tools and service prototypes."
+    }
+  },
+  "FinalCta": {
+    "title": "Have a project? Let's talk.",
+    "subtitle": "The first meeting is free. I'll give you a candid take on where to start, what's feasible, and a rough timeline.",
+    "button": "Request a free consultation"
+  },
+  "Footer": {
+    "tagline": "Terry Lee · Full-stack development partner",
+    "contactLabel": "Contact",
+    "email": "terryehlee@gmail.com",
+    "kakao": "KakaoTalk @terryehlee",
+    "copyright": "© 2026 Terry Lee. All rights reserved."
+  },
+  "About": {
+    "title": "About",
+    "intro": "Hi, I'm Terry Lee.",
+    "nameStoryTitle": "The story behind the name",
+    "nameStory": "My Korean name is Eunhan Lee — initials EHLee. The 'EH' sounds like the Korean syllable '태', and that became the seed for choosing Terry as my English name. The domain terryehlee.com weaves together my real name, the sound, and the persona.",
+    "bodyTitle": "What I've worked on",
+    "body": "Large-scale renewal of a Cafe24 PHP legacy system into a Next.js full-stack. Full lifecycle of C-Mate, a Christian matching platform. Various-scale projects through SI agencies. As a solo freelancer, I take ownership of planning, design, development, and operations together."
+  },
+  "ServicesPage": {
+    "title": "Services",
+    "subtitle": "One person, end to end. Pricing is calculated per case based on scope and engagement type."
+  },
+  "Contact": {
+    "title": "Contact",
+    "subtitle": "I take on project inquiries and consultations. Reply within 24 hours.",
+    "formNote": "The contact form is being activated soon. For now, please reach out by email or KakaoTalk."
+  },
+  "Work": {
+    "title": "Selected work",
+    "subtitle": "More detailed case studies are coming soon."
   }
 }
