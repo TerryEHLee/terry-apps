@@ -7,9 +7,16 @@ import { routing } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import "@/app/globals.css";
 
-const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
+
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000");
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Terry Lee — 풀스택 개발 파트너",
     template: "%s | Terry Lee",
@@ -37,6 +44,12 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={cn("font-sans", geist.variable)}>
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+        />
+      </head>
       <body className="antialiased">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
