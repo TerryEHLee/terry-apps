@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# 개인 작업 노트 (가격 리서치, 회의록, 견적 초안 등 비공개 파일)
+/notes
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
