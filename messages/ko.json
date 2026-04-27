@@ -59,7 +59,7 @@
     },
     "card5": {
       "title": "운영 · 유지보수",
-      "description": "배포·모니터링·장애 대응 (월 단위)",
+      "description": "배포·모니터링·장애 대응 — 월·주·건 단위 자유 협의",
       "recommended": "내부 개발자 없이 안정 운영이 필요한 분"
     }
   },
@@ -92,7 +92,7 @@
     "tagline": "Terry Lee · 풀스택 개발 파트너",
     "contactLabel": "문의",
     "email": "terryehlee@gmail.com",
-    "kakao": "KakaoTalk @terryehlee",
+    "kakao": "guyehl7",
     "copyright": "© 2026 Terry Lee. All rights reserved."
   },
   "About": {

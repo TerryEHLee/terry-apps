@@ -59,7 +59,7 @@
     },
     "card5": {
       "title": "Operations and maintenance",
-      "description": "Deployment, monitoring, incident response (monthly)",
+      "description": "Deployment, monitoring, incident response — flexible engagement (monthly, weekly, or per-incident)",
       "recommended": "If you need stable ops without an in-house dev"
     }
   },
@@ -92,7 +92,7 @@
     "tagline": "Terry Lee · Full-stack development partner",
     "contactLabel": "Contact",
     "email": "terryehlee@gmail.com",
-    "kakao": "KakaoTalk @terryehlee",
+    "kakao": "guyehl7",
     "copyright": "© 2026 Terry Lee. All rights reserved."
   },
   "About": {

@@ -43,7 +43,9 @@ export function SiteFooter() {
                 {tFooter("email")}
               </a>
             </div>
-            <div className="text-muted-foreground">{tFooter("kakao")}</div>
+            <div className="text-muted-foreground">
+              KakaoTalk · {tFooter("kakao")}
+            </div>
           </div>
         </div>
         <div className="border-t border-border/40">
