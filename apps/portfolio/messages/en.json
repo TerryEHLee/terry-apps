@@ -67,21 +67,26 @@
     "eyebrow": "Selected work",
     "title": "Recent projects",
     "viewAll": "See all work",
-    "case1": {
-      "client": "Cafe24-based membership service",
-      "type": "Legacy renewal",
-      "summary": "Incremental zero-downtime migration of PHP legacy to a Next.js full-stack."
-    },
-    "case2": {
-      "client": "C-Mate · Christian matching platform",
-      "type": "New build + operations",
-      "summary": "Two-track full-stack admin/user + matching algorithm + Cafe24 external DB integration."
-    },
-    "case3": {
-      "client": "Four side projects",
-      "type": "New build",
-      "summary": "Personal tools and service prototypes."
-    }
+    "morePending": "Case studies from earlier SI-agency projects are being added over time."
+  },
+  "CaseStudy": {
+    "backToWork": "Work",
+    "serviceLabel": "The service",
+    "roleLabel": "Role",
+    "periodLabel": "Timeline",
+    "stackLabel": "Stack",
+    "liveLabel": "View live",
+    "problemLabel": "Problem",
+    "approachLabel": "Approach",
+    "solutionLabel": "Screens",
+    "resultsLabel": "Results",
+    "imagePending": "Image coming soon",
+    "metricPending": "To be measured"
+  },
+  "CaseCta": {
+    "title": "Need results like these?",
+    "body": "The person who built this case will own your service too — from planning to operations. This very site was built by the same hands.",
+    "button": "Request a free consultation"
   },
   "FinalCta": {
     "title": "Have a project? Let's talk.",
@@ -114,6 +119,7 @@
   },
   "Work": {
     "title": "Selected work",
-    "subtitle": "More detailed case studies are coming soon."
+    "subtitle": "One project or many — planning through operations, shown through real work.",
+    "morePending": "Case studies from earlier SI-agency projects are being added over time."
   }
 }

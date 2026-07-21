@@ -67,21 +67,26 @@
     "eyebrow": "작업 사례",
     "title": "최근에 함께한 프로젝트",
     "viewAll": "전체 작업 사례 보기",
-    "case1": {
-      "client": "Cafe24 기반 회원제 서비스",
-      "type": "레거시 리뉴얼",
-      "summary": "PHP 레거시 시스템을 Next.js 풀스택으로 무중단 점진 마이그레이션."
-    },
-    "case2": {
-      "client": "C-Mate · 크리스천 매칭 플랫폼",
-      "type": "신규 개발 + 운영",
-      "summary": "관리자/유저 두 트랙 풀스택 + 매칭 알고리즘 + Cafe24 외부 DB 연동."
-    },
-    "case3": {
-      "client": "사이드 프로젝트 4건",
-      "type": "신규 개발",
-      "summary": "퍼스널 도구·서비스 시제품 구축."
-    }
+    "morePending": "이전 SI 회사에서 마무리한 프로젝트 사례는 순차적으로 추가됩니다."
+  },
+  "CaseStudy": {
+    "backToWork": "작업 사례",
+    "serviceLabel": "서비스 소개",
+    "roleLabel": "역할",
+    "periodLabel": "기간",
+    "stackLabel": "스택",
+    "liveLabel": "라이브 보기",
+    "problemLabel": "문제",
+    "approachLabel": "접근",
+    "solutionLabel": "화면",
+    "resultsLabel": "결과",
+    "imagePending": "이미지 준비 중",
+    "metricPending": "집계 예정"
+  },
+  "CaseCta": {
+    "title": "비슷한 결과가 필요하세요?",
+    "body": "이 케이스를 만든 사람이, 당신의 서비스도 기획부터 운영까지 책임집니다. 지금 보고 계신 이 사이트 역시 같은 손으로 만들었습니다.",
+    "button": "무료 상담 신청"
   },
   "FinalCta": {
     "title": "프로젝트가 있으시면, 한 번 이야기해봐요.",
@@ -114,6 +119,7 @@
   },
   "Work": {
     "title": "작업 사례",
-    "subtitle": "더 자세한 케이스 스터디는 곧 추가됩니다."
+    "subtitle": "하나를 맡겨도 기획부터 운영까지 — 실제 프로젝트로 보여드립니다.",
+    "morePending": "이전 SI 회사에서 마무리한 프로젝트 사례는 순차적으로 추가됩니다."
   }
 }

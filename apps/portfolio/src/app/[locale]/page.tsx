@@ -1,12 +1,18 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
+import { getAllCases } from "@/content/cases";
+import { localizeCase, type CaseLocale } from "@/content/cases/types";
+import { CaseImage } from "@/components/case/case-image";
 
 export default function HomePage() {
   const tHero = useTranslations("Hero");
   const tDiff = useTranslations("Differentiator");
   const tServices = useTranslations("Services");
   const tCases = useTranslations("Cases");
+  const tCase = useTranslations("CaseStudy");
+  const locale = useLocale() as CaseLocale;
+  const cases = getAllCases();
 
   return (
     <>
@@ -112,24 +118,37 @@ export default function HomePage() {
               {tCases("viewAll")} →
             </Link>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {([1, 2, 3] as const).map((n) => (
-              <div
-                key={n}
-                className="space-y-3 p-6 rounded-xl border border-border/40 bg-card hover:border-brand/30 transition-colors"
-              >
-                <p className="text-xs font-medium text-brand uppercase tracking-wide">
-                  {tCases(`case${n}.type`)}
-                </p>
-                <h3 className="text-xl font-semibold tracking-tight">
-                  {tCases(`case${n}.client`)}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  {tCases(`case${n}.summary`)}
-                </p>
-              </div>
-            ))}
+          <div className="space-y-6">
+            {cases.map((study) => {
+              const c = localizeCase(study, locale);
+              return (
+                <Link
+                  key={study.slug}
+                  href={`/work/${study.slug}`}
+                  className="group grid grid-cols-1 gap-6 rounded-2xl border border-border/40 bg-card p-6 transition-colors hover:border-brand/40 md:grid-cols-2 md:gap-8"
+                >
+                  <CaseImage
+                    image={study.cover}
+                    pendingLabel={tCase("imagePending")}
+                  />
+                  <div className="flex flex-col justify-center space-y-3">
+                    <p className="text-xs font-medium uppercase tracking-wide text-brand">
+                      {study.typeLabel[locale]}
+                    </p>
+                    <h3 className="text-xl font-semibold tracking-tight">
+                      {c.client}
+                    </h3>
+                    <p className="leading-relaxed text-muted-foreground">
+                      {c.summary}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
+          <p className="text-sm text-muted-foreground">
+            {tCases("morePending")}
+          </p>
           <div className="md:hidden text-center pt-2">
             <Link
               href="/work"
