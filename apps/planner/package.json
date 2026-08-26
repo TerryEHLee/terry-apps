@@ -4,10 +4,12 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",
+    "drizzle-orm": "^0.45.2",
     "expo": "~57.0.4",
     "expo-constants": "~57.0.3",
     "expo-linking": "~57.0.2",
     "expo-router": "~57.0.4",
+    "expo-sqlite": "~57.0.1",
     "expo-status-bar": "~57.0.0",
     "react": "19.2.3",
     "react-native": "0.86.0",
